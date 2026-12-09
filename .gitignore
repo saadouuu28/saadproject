@@ -1,6 +1,2 @@
-.venv/
-__pycache__/
-.pytest_cache/
-results.xml
-.env
-*.pyc
+# Created by pytest automatically.
+*
